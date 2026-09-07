@@ -12,7 +12,7 @@
 
 ## Current Projects
 
-- 🖥️ **[piem](https://github.com/dnouri/piem)**: An ergonomic Emacs frontend for Pi, the agent harness. On MELPA.
+- 🖥️ **[Pilish](https://github.com/dnouri/pilish)**: An Emacs porcelain for the Pi coding agent. On MELPA.
 - 🥽 **[pi-submarine](https://github.com/dnouri/pi-submarine)**: Straightforward delegation of tasks to subagents in Pi.
 - 📝 **[md-ts-mode](https://github.com/dnouri/md-ts-mode)**: Tree-sitter powered Markdown major mode for Emacs 29+.
 - 📐 **[markdown-table-wrap](https://github.com/dnouri/markdown-table-wrap)**: Automatic Markdown table column wrapping for Emacs.
