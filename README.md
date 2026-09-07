@@ -7,7 +7,6 @@
 
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/nouri-0A66C2?logo=linkedin-white&logoColor=fff&style=flat-square)](https://linkedin.com/in/nouri)
 [![Kaggle](https://img.shields.io/badge/dnouri-20BEFF?style=flat-square&logo=kaggle&logoColor=white&logoSize=auto)](https://www.kaggle.com/dnouri/competitions)
-[![X](https://img.shields.io/badge/@dnouri-000000?style=flat-square&logo=x&logoColor=white)](https://twitter.com/dnouri)
 [![Blog](https://img.shields.io/badge/danielnouri.org-FF4088?style=flat-square&logo=rss&logoColor=white)](https://danielnouri.org/notes/)
 
 ## Current Projects
