@@ -15,6 +15,7 @@
 - 🥽 **[pi-submarine](https://github.com/dnouri/pi-submarine)**: Straightforward delegation of tasks to subagents in Pi.
 - 📝 **[md-ts-mode](https://github.com/dnouri/md-ts-mode)**: Tree-sitter powered Markdown major mode for Emacs 29+.
 - 📐 **[markdown-table-wrap](https://github.com/dnouri/markdown-table-wrap)**: Automatic Markdown table column wrapping for Emacs.
+- 🦔 **[Letterby](https://dnouri.github.io/Letterby/)** ([repo](https://github.com/dnouri/Letterby)): A typing practice game for children in English, German, and Swedish.
 - 🗺️ **[CrimeCity3K](https://crimecity.danielnouri.org/)** ([repo](https://github.com/dnouri/crimecity3k)): Browse 100k+ Swedish police incidents on a map. Filter, search, compare across regions.
 - 🧱 **[Zigfall](https://dnouri.github.io/Zigfall/)** ([repo](https://github.com/dnouri/Zigfall)): A clone of a well-known falling-block puzzle game implemented in Zig, with P2P online play.
 - 🪑 **[Posturama](https://dnouri.github.io/Posturama)** ([repo](https://github.com/dnouri/Posturama)): Webcam-based posture alerts to prevent neck strain. No install, no data leaves your browser.
