@@ -22,9 +22,11 @@
 - ✈️ **[Aviation Anomaly](https://anomaly.danielnouri.org/)** ([repo](https://github.com/dnouri/aviation-anomaly)): 5.1 billion ADS-B records filtered to find the real emergencies.
 - 🌅 **[daylight-hours](https://dnouri.github.io/daylight-hours/)** ([repo](https://github.com/dnouri/daylight-hours)): Visualize sunrise, sunset, and daylight patterns throughout the year.
 - 🧪 **[pytest-bashdoctest](https://github.com/dnouri/pytest-bashdoctest)**: Docs rot. Test examples in your documentation to prevent that.
+- 🎹 **[Cold Cut](https://coldcut.kimi.page/)**: AI-built browser sampler with eight pads, stretching, filters, resampling, and bar-timed playback.
 
 ## Legacy Work
 
+- 🐍 **[midi2sc](https://github.com/dnouri/midi2sc)**: Python glue between Seq24 and SuperCollider, with MIDI mappings and presets (2009).
 - 📚 **[nolearn](https://github.com/dnouri/nolearn)**: Pioneering deep learning library, integrated Lasagne and scikit-learn (954⭐)
 - 🔬 **[skorch](https://github.com/skorch-dev/skorch)**: Co-author of the popular scikit-learn compatible PyTorch wrapper (6k⭐)
 - ⚙️ **[palladium](https://github.com/ottogroup/palladium)**: Framework for setting up predictive analytics services (488⭐)
