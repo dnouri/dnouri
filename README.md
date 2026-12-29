@@ -40,16 +40,16 @@
 
 ## Legacy Work
 
-- 🐍 **[midi2sc](https://github.com/dnouri/midi2sc)**: Python glue between Seq24 and SuperCollider, with MIDI mappings and presets (2009).
-- 📚 **[nolearn](https://github.com/dnouri/nolearn)**: Pioneering deep learning library, integrated Lasagne and scikit-learn (950⭐)
-- 🔬 **[skorch](https://github.com/skorch-dev/skorch)**: Co-author of the popular scikit-learn compatible PyTorch wrapper (6.2k⭐)
-- ⚙️ **[palladium](https://github.com/ottogroup/palladium)**: Framework for setting up predictive analytics services (493⭐)
-- 🧠 **[cuda-convnet](https://github.com/dnouri/cuda-convnet)**: Fork of Alex Krizhevsky's GPU CNN framework where I added dropout in 2013, plus [noccn](https://github.com/dnouri/noccn) utilities (262⭐)
 - 🏥 **Medical AI**: US patents on AI-guided ultrasound, probe navigation ([US10993697](https://patents.google.com/patent/US20170360401A1)) and automated diagnosis ([US11540808](https://patents.google.com/patent/US11540808B2))
 - 🏆 **[Kaggle Master](https://www.kaggle.com/dnouri)**: Six competitions, three top-10 finishes, three top-10%
 - 🐋 **[Using deep learning to listen for whales](https://danielnouri.org/notes/2014/01/10/using-deep-learning-to-listen-for-whales)**: Applied ImageNet CNN architecture to audio signals (2014)
 - 🎯 **[Using CNNs to detect facial keypoints](https://danielnouri.org/notes/2014/12/17/using-convolutional-neural-nets-to-detect-facial-keypoints-tutorial)**: Widely-read tutorial for training a CNN to detect facial keypoints
 - 🦋 **[Identifying birds, butterflies, and wildflowers](https://danielnouri.org/notes/2014/09/13/identifying-birds,-butterflies,-and-wildflowers-with-a-snap/)**: Image recognition for species identification (2014)
+- 📚 **[nolearn](https://github.com/dnouri/nolearn)**: Pioneering deep learning library, integrated Lasagne and scikit-learn (950⭐)
+- 🔬 **[skorch](https://github.com/skorch-dev/skorch)**: Co-author of the popular scikit-learn compatible PyTorch wrapper (6.2k⭐)
+- ⚙️ **[palladium](https://github.com/ottogroup/palladium)**: Framework for setting up predictive analytics services (493⭐)
+- 🧠 **[cuda-convnet](https://github.com/dnouri/cuda-convnet)**: Fork of Alex Krizhevsky's GPU CNN framework where I added dropout in 2013, plus [noccn](https://github.com/dnouri/noccn) utilities (262⭐)
+- 🐍 **[midi2sc](https://github.com/dnouri/midi2sc)**: Python glue between Seq24 and SuperCollider, with MIDI mappings and presets (2009).
 - 🎮 **[roblox-pi-template](https://github.com/dnouri/roblox-pi-template)**: Build Roblox games by talking to AI.
 - 🌾 **[Infarmous](https://www.roblox.com/games/110323145458244)** ([repo](https://github.com/dnouri/infarmous)): Multiplayer farming game on Roblox, vibe coded using `roblox-pi-template`.
 
