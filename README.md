@@ -11,26 +11,40 @@
 
 ## Current Projects
 
+### AI Agents & Emacs
+
 - 🖥️ **[Pilish](https://github.com/dnouri/pilish)**: An Emacs porcelain for the Pi coding agent. On MELPA.
 - 🥽 **[pi-submarine](https://github.com/dnouri/pi-submarine)**: Straightforward delegation of tasks to subagents in Pi.
+- 🧰 **[dnopi](https://github.com/dnouri/ai-config)**: Pi skills and extensions, plus an adaptation of poteto-mode for `pi-coding-agent`.
 - 📝 **[md-ts-mode](https://github.com/dnouri/md-ts-mode)**: Tree-sitter powered Markdown major mode for Emacs 29+.
 - 📐 **[markdown-table-wrap](https://github.com/dnouri/markdown-table-wrap)**: Automatic Markdown table column wrapping for Emacs.
-- 🦔 **[Letterby](https://dnouri.github.io/Letterby/)** ([repo](https://github.com/dnouri/Letterby)): A typing practice game for children in English, German, and Swedish.
-- 🗺️ **[CrimeCity3K](https://crimecity.danielnouri.org/)** ([repo](https://github.com/dnouri/crimecity3k)): 80k+ Swedish police incidents on a map, updated daily. Filter, search, compare across regions.
-- 🧱 **[Zigfall](https://dnouri.github.io/Zigfall/)** ([repo](https://github.com/dnouri/Zigfall)): A clone of a well-known falling-block puzzle game implemented in Zig, with P2P online play.
+
+### Browser, Audio & Games
+
+- 🎹 **[Cold Cut](https://coldcut.kimi.page/)** ([repo](https://github.com/dnouri/cold-cut)): AI-built browser sampler and Python audio slicer with 8/16/24 pads, stretching, filters, resampling, and bar-timed playback.
+- 🗣️ **[TalkingHead](https://dnouri.github.io/talkinghead/)** ([repo](https://github.com/dnouri/talkinghead)): Browser speech avatar with local Kokoro inference, lip sync, and subtitles. No server, no API key.
 - 🪑 **[Posturama](https://dnouri.github.io/Posturama)** ([repo](https://github.com/dnouri/Posturama)): Webcam-based posture alerts to prevent neck strain. No install, no data leaves your browser.
+- 🦔 **[Letterby](https://dnouri.github.io/Letterby/)** ([repo](https://github.com/dnouri/Letterby)): A typing practice game for children in English, German, and Swedish.
+- 🧱 **[Zigfall](https://dnouri.github.io/Zigfall/)** ([repo](https://github.com/dnouri/Zigfall)): A clone of a well-known falling-block puzzle game implemented in Zig, with P2P online play.
+- 💄 **[MAKE1UP](https://dnouri.github.io/make1up/)** ([repo](https://github.com/dnouri/make1up)): Local-first Three.js browser makeup game. Paint a 3D portrait, match a brief, and export a cover.
+
+### Data, Systems & Investigations
+
+- 🗺️ **[CrimeCity3K](https://crimecity.danielnouri.org/)** ([repo](https://github.com/dnouri/crimecity3k)): 80k+ Swedish police incidents on a map, updated daily. Filter, search, compare across regions.
 - ✈️ **[Aviation Anomaly](https://anomaly.danielnouri.org/)** ([repo](https://github.com/dnouri/aviation-anomaly)): 5.1 billion ADS-B records filtered to find the real emergencies.
 - 🌅 **[daylight-hours](https://dnouri.github.io/daylight-hours/)** ([repo](https://github.com/dnouri/daylight-hours)): Visualize sunrise, sunset, and daylight patterns throughout the year.
+- 🛡️ **[stuxnet-study](https://github.com/dnouri/stuxnet-study)**: A readable C11 model of documented Stuxnet mechanisms for defensive study.
+- 📡 **[geoclue-ikb.at](https://github.com/dnouri/geoclue-ikb.at)**: What Debian's GeoClue sends to BeaconDB when a Linux desktop asks where it is, plus a local check script.
+- 🎙️ **[voxtype-setup](https://github.com/dnouri/voxtype-setup)**: Local Whisper dictation kit for KDE Plasma 6 and Wayland. Toggle with Super+Space, transcribe locally, paste.
 - 🧪 **[pytest-bashdoctest](https://github.com/dnouri/pytest-bashdoctest)**: Docs rot. Test examples in your documentation to prevent that.
-- 🎹 **[Cold Cut](https://coldcut.kimi.page/)**: AI-built browser sampler with eight pads, stretching, filters, resampling, and bar-timed playback.
 
 ## Legacy Work
 
 - 🐍 **[midi2sc](https://github.com/dnouri/midi2sc)**: Python glue between Seq24 and SuperCollider, with MIDI mappings and presets (2009).
-- 📚 **[nolearn](https://github.com/dnouri/nolearn)**: Pioneering deep learning library, integrated Lasagne and scikit-learn (954⭐)
-- 🔬 **[skorch](https://github.com/skorch-dev/skorch)**: Co-author of the popular scikit-learn compatible PyTorch wrapper (6k⭐)
-- ⚙️ **[palladium](https://github.com/ottogroup/palladium)**: Framework for setting up predictive analytics services (488⭐)
-- 🧠 **[cuda-convnet](https://github.com/dnouri/cuda-convnet)**: Fork of Alex Krizhevsky's GPU CNN framework where I added dropout in 2013, plus [noccn](https://github.com/dnouri/noccn) utilities (260⭐)
+- 📚 **[nolearn](https://github.com/dnouri/nolearn)**: Pioneering deep learning library, integrated Lasagne and scikit-learn (950⭐)
+- 🔬 **[skorch](https://github.com/skorch-dev/skorch)**: Co-author of the popular scikit-learn compatible PyTorch wrapper (6.2k⭐)
+- ⚙️ **[palladium](https://github.com/ottogroup/palladium)**: Framework for setting up predictive analytics services (493⭐)
+- 🧠 **[cuda-convnet](https://github.com/dnouri/cuda-convnet)**: Fork of Alex Krizhevsky's GPU CNN framework where I added dropout in 2013, plus [noccn](https://github.com/dnouri/noccn) utilities (262⭐)
 - 🏥 **Medical AI**: US patents on AI-guided ultrasound, probe navigation ([US10993697](https://patents.google.com/patent/US20170360401A1)) and automated diagnosis ([US11540808](https://patents.google.com/patent/US11540808B2))
 - 🏆 **[Kaggle Master](https://www.kaggle.com/dnouri)**: Six competitions, three top-10 finishes, three top-10%
 - 🐋 **[Using deep learning to listen for whales](https://danielnouri.org/notes/2014/01/10/using-deep-learning-to-listen-for-whales)**: Applied ImageNet CNN architecture to audio signals (2014)
